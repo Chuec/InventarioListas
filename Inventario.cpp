@@ -3,6 +3,8 @@
 #include "Lista.h"
 using namespace std;
 
+//Hola mundo
+
 void mostrarMenu() {
     cout << "\n=== MENU DE OPCIONES ===\n"
      << "1. Agregar producto\n"

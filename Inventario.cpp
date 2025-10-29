@@ -3,6 +3,8 @@
 #include "Lista.h"
 using namespace std;
 
+// hola emma este es una prueba de commit, perdon por las molestias jsjsjsj
+
 void mostrarMenu() {
     cout << "\n=== MENU DE OPCIONES ===\n"
      << "1. Agregar producto\n"
